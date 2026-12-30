@@ -1,0 +1,7 @@
+One candidate per line, for trying against history.json with
+--now 2026-01-01T13:00:00Z. Expected decisions are in examples/README.md.
+
+Deploy finished: API is up, error rate 0.2%, queue depth 14.
+No change since the morning report; everything is unchanged.
+API is down, error rate 18%, queue depth 340.
+Weekly metrics: signups 120, churn 3, revenue index 98.
